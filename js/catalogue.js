@@ -86,7 +86,7 @@ export const CATEGORIES = [
     acuityTitle: '02 - SCARS & STRETCH MARKS CAMOUFLAGE',
     acuityUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/02%2520-%2520SCARS%2520%2526%2520STRETCH%2520MARKS%2520CAMOUFLAGE',
     shortDesc: 'Inkless MCA needling and colour-matched ink camouflage tattoo for scars, stretch marks and pigment loss.',
-    intro: 'All new clients require an in-person consultation first. Treatment cannot take place on the same day as the consultation and is scheduled for another day. Total treatment pricing depends on area, size and hours taken, quoted at consultation (estimate price list: https://bit.ly/ink-inkless).',
+    intro: 'All new clients require an in-person consultation first. Treatment cannot take place on the same day as the consultation and is scheduled for another day. Total treatment pricing depends on area, size and hours taken, quoted at consultation.',
     prepLink: true,
     families: [
       {
@@ -102,7 +102,8 @@ export const CATEGORIES = [
             price: '£50',
             priceType: 'Non-refundable booking fee',
             description: 'Assessment for injury scars, surgical scars, stretch marks, burn scars, pigment loss, acne scars, toe corns and facial scars. Covers Inkless MCA Needling (repairing serum, no ink) and Ink Camouflage (colour-matched pigments + test patch).',
-            eligibility: 'Mandatory for all new clients prior to treatment. Estimated price list: https://bit.ly/ink-inkless',
+            eligibility: 'Mandatory for all new clients prior to treatment.',
+            priceListUrl: 'https://bit.ly/ink-inkless',
             depositTerms: '£50 non-refundable booking fee (clinic poster notes this cannot be transferred to any future booking).',
             addons: [],
             comingSoon: false,
@@ -128,7 +129,7 @@ export const CATEGORIES = [
             depositTerms: '£50 booking deposit required to secure your appointment; remainder of the quoted fee is due on the day.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book £50 deposit in Acuity',
+            bookingLabel: 'Book £50 deposit',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/02%2520-%2520SCARS%2520%2526%2520STRETCH%2520MARKS%2520CAMOUFLAGE/appointment/81250016/calendar/12394679'
           },
           {
@@ -143,7 +144,7 @@ export const CATEGORIES = [
             depositTerms: '£50 booking deposit required to secure your appointment; remainder of the quoted fee is due on the day.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book £50 deposit in Acuity',
+            bookingLabel: 'Book £50 deposit',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/02%2520-%2520SCARS%2520%2526%2520STRETCH%2520MARKS%2520CAMOUFLAGE/appointment/81249995/calendar/12394679'
           }
         ]
@@ -177,7 +178,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply (48-hour notice for changes).',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/03%2520-%2520SKIN%2520BOOSTERS/appointment/81250757/calendar/12394679'
           },
           {
@@ -192,7 +193,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply (48-hour notice for changes).',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/03%2520-%2520SKIN%2520BOOSTERS/appointment/81250651/calendar/12394679'
           }
         ]
@@ -214,7 +215,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/03%2520-%2520SKIN%2520BOOSTERS/appointment/81250644/calendar/12394679'
           },
           {
@@ -229,7 +230,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/03%2520-%2520SKIN%2520BOOSTERS/appointment/88728008/calendar/12394679'
           }
         ]
@@ -251,7 +252,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/03%2520-%2520SKIN%2520BOOSTERS/appointment/81251006/calendar/12394679'
           },
           {
@@ -266,7 +267,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/03%2520-%2520SKIN%2520BOOSTERS/appointment/81250229/calendar/12394679'
           },
           {
@@ -281,7 +282,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/03%2520-%2520SKIN%2520BOOSTERS/appointment/99738075/calendar/12394679'
           }
         ]
@@ -315,7 +316,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/04%2520-%2520SKIN%2520CORRECTION%2520(ACNE%252C%2520PIGMENTATION%252C%2520ROSACEA%252C%2520TEXTURE)/appointment/83494485/calendar/12394679'
           },
           {
@@ -326,8 +327,8 @@ export const CATEGORIES = [
             price: '£475',
             priceType: 'Listed fee',
             description: 'Targeted treatment for enlarged pores. Two treatments required every 3 months.',
-            eligibility: 'Currently listed as Coming Soon — online booking on this site is paused pending owner confirmation.',
-            depositTerms: 'Not yet open for direct site booking.',
+            eligibility: '',
+            depositTerms: 'Coming soon',
             addons: [],
             comingSoon: true,
             bookingLabel: 'Coming Soon',
@@ -352,7 +353,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['Neck Add-on (+15 mins): £30'],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/04%2520-%2520SKIN%2520CORRECTION%2520(ACNE%252C%2520PIGMENTATION%252C%2520ROSACEA%252C%2520TEXTURE)/appointment/81248818/calendar/12394679'
           },
           {
@@ -367,7 +368,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['Neck Add-on — 3 Treatments (+15 mins): £150'],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/04%2520-%2520SKIN%2520CORRECTION%2520(ACNE%252C%2520PIGMENTATION%252C%2520ROSACEA%252C%2520TEXTURE)/appointment/81251563/calendar/12394679'
           }
         ]
@@ -389,7 +390,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['Neck Add-on (+15 mins): £30'],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/04%2520-%2520SKIN%2520CORRECTION%2520(ACNE%252C%2520PIGMENTATION%252C%2520ROSACEA%252C%2520TEXTURE)/appointment/81241902/calendar/12394679'
           },
           {
@@ -404,7 +405,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['Neck Add-on — 3 Treatments (+15 mins): £150'],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/04%2520-%2520SKIN%2520CORRECTION%2520(ACNE%252C%2520PIGMENTATION%252C%2520ROSACEA%252C%2520TEXTURE)/appointment/81251531/calendar/12394679'
           }
         ]
@@ -426,7 +427,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/04%2520-%2520SKIN%2520CORRECTION%2520(ACNE%252C%2520PIGMENTATION%252C%2520ROSACEA%252C%2520TEXTURE)/appointment/81238197/calendar/12394679'
           },
           {
@@ -441,7 +442,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/04%2520-%2520SKIN%2520CORRECTION%2520(ACNE%252C%2520PIGMENTATION%252C%2520ROSACEA%252C%2520TEXTURE)/appointment/81498968/calendar/12394679'
           }
         ]
@@ -458,12 +459,12 @@ export const CATEGORIES = [
             sessions: '1 session',
             price: '£120',
             priceType: 'Single session',
-            description: 'Includes hyaluronic acid glide. Optional boosters can be selected as add-ons inside Acuity.',
+            description: 'Includes hyaluronic acid glide. Optional boosters can be selected as add-ons during booking.',
             eligibility: 'Review pre-treatment skincare stop windows before booking.',
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['+ BioRePeel: +£40', '+ Exosomes: +£80', '+ PRP: +£80'],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/04%2520-%2520SKIN%2520CORRECTION%2520(ACNE%252C%2520PIGMENTATION%252C%2520ROSACEA%252C%2520TEXTURE)/appointment/81251805/calendar/12394679'
           },
           {
@@ -478,7 +479,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['+ Exosomes x3: +£200', '+ PRP x3: +£200', '+ BioRePeel x3: +£120', '+ Skin Booster x3: +£25'],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/04%2520-%2520SKIN%2520CORRECTION%2520(ACNE%252C%2520PIGMENTATION%252C%2520ROSACEA%252C%2520TEXTURE)/appointment/97171244/calendar/12394679'
           },
           {
@@ -493,7 +494,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['+ Exosomes x6: +£200', '+ PRP x6: +£400', '+ BioRePeel x6: +£240', '+ Skin Booster x6: +£100'],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/04%2520-%2520SKIN%2520CORRECTION%2520(ACNE%252C%2520PIGMENTATION%252C%2520ROSACEA%252C%2520TEXTURE)/appointment/97171306/calendar/12394679'
           }
         ]
@@ -527,7 +528,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/05%2520-%2520HAIR%2520LOSS%2FTHINNING/appointment/82877843/calendar/12394679'
           },
           {
@@ -542,7 +543,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/05%2520-%2520HAIR%2520LOSS%2FTHINNING/appointment/97171166/calendar/12394679'
           },
           {
@@ -557,7 +558,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/05%2520-%2520HAIR%2520LOSS%2FTHINNING/appointment/97171196/calendar/12394679'
           }
         ]
@@ -579,7 +580,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['Biotin: +£15'],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/05%2520-%2520HAIR%2520LOSS%2FTHINNING/appointment/97675865/calendar/12394679'
           },
           {
@@ -594,7 +595,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['Biotin: +£15', 'Hair Biotin: +£30', 'Hair Exosomes: +£30', 'Hair Vitamins: +£30'],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/05%2520-%2520HAIR%2520LOSS%2FTHINNING/appointment/81249561/calendar/12394679'
           },
           {
@@ -609,7 +610,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['Biotin: +£15', 'Hair Biotin: +£30', 'Hair Exosomes: +£30', 'Hair Vitamins: +£30'],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/05%2520-%2520HAIR%2520LOSS%2FTHINNING/appointment/81510677/calendar/12394679'
           }
         ]
@@ -643,7 +644,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['Bunny Lines (+5 mins): +£30', 'Jelly Roll (+5 mins): +£30'],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/06%2520-%2520ANTI-WRINKLE%2520INJECTIONS/appointment/81168143/calendar/12394679'
           },
           {
@@ -658,7 +659,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['Bunny Lines (+5 mins): +£30', 'Jelly Roll (+5 mins): +£30'],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/06%2520-%2520ANTI-WRINKLE%2520INJECTIONS/appointment/81168326/calendar/12394679'
           },
           {
@@ -673,7 +674,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['Bunny Lines (+5 mins): +£30', 'Jelly Roll (+5 mins): +£30'],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/06%2520-%2520ANTI-WRINKLE%2520INJECTIONS/appointment/97173788/calendar/12394679'
           }
         ]
@@ -695,7 +696,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['Bunny Lines (+5 mins): +£30', 'Jelly Roll (+5 mins): +£30'],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/06%2520-%2520ANTI-WRINKLE%2520INJECTIONS/appointment/97174152/calendar/12394679'
           },
           {
@@ -710,7 +711,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/06%2520-%2520ANTI-WRINKLE%2520INJECTIONS/appointment/100343128/calendar/12394679'
           },
           {
@@ -725,7 +726,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['Bunny Lines (+5 mins): +£30', 'Jelly Roll (+5 mins): +£30'],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/06%2520-%2520ANTI-WRINKLE%2520INJECTIONS/appointment/97174058/calendar/12394679'
           },
           {
@@ -740,7 +741,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: ['Bunny Lines (+5 mins): +£30', 'Jelly Roll (+5 mins): +£30'],
             comingSoon: false,
-            bookingLabel: 'Book in Acuity',
+            bookingLabel: 'Book appointment',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/06%2520-%2520ANTI-WRINKLE%2520INJECTIONS/appointment/81167701/calendar/12394679'
           }
         ]
@@ -774,7 +775,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/07%2520-%2520BODY/appointment/100305937/calendar/12394679'
           },
           {
@@ -789,7 +790,7 @@ export const CATEGORIES = [
             depositTerms: 'Standard clinic booking terms apply.',
             addons: [],
             comingSoon: false,
-            bookingLabel: 'Book course in Acuity',
+            bookingLabel: 'Book course',
             bookingUrl: 'https://180skinandaesthetics.as.me/schedule/2f191ede/category/07%2520-%2520BODY/appointment/100305964/calendar/12394679'
           }
         ]
@@ -807,8 +808,8 @@ export const CATEGORIES = [
             price: '£600',
             priceType: 'Listed fee',
             description: 'For discoloured underarms, inner thighs and bikini areas.',
-            eligibility: 'Currently listed as Coming Soon — online booking on this site is paused pending owner confirmation.',
-            depositTerms: 'Not yet open for direct site booking.',
+            eligibility: '',
+            depositTerms: 'Coming soon',
             addons: [],
             comingSoon: true,
             bookingLabel: 'Coming Soon',

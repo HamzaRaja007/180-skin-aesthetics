@@ -90,7 +90,18 @@ function renderTreatmentCard(item) {
 
         <p class="treatment-desc">${escapeHtml(item.description)}</p>
 
-        ${item.eligibility ? `<p class="treatment-prereq"><strong>Eligibility &amp; prep:</strong> ${escapeHtml(item.eligibility)}</p>` : ''}
+        ${
+          item.eligibility || item.priceListUrl
+            ? `<p class="treatment-prereq">
+                ${item.eligibility ? `<strong>Eligibility &amp; prep:</strong> ${escapeHtml(item.eligibility)}` : ''}
+                ${
+                  item.priceListUrl
+                    ? ` <a href="${escapeHtml(item.priceListUrl)}" target="_blank" rel="noopener noreferrer">View price list</a>`
+                    : ''
+                }
+              </p>`
+            : ''
+        }
         ${item.addons && item.addons.length ? `<p class="treatment-addons"><strong>Optional add-ons:</strong> ${escapeHtml(item.addons.join(' · '))}</p>` : ''}
       </div>
 
@@ -102,12 +113,12 @@ function renderTreatmentCard(item) {
 
         ${
           isSoon
-            ? `<span class="badge badge-soon" aria-label="Coming soon — booking unavailable">Booking paused — Coming Soon</span>`
+            ? `<span class="badge badge-soon">Coming soon</span>`
             : `<button type="button" class="btn btn-primary btn-sm" data-book-id="${escapeHtml(item.id)}">
                 ${escapeHtml(formatButtonLabel(item))}
               </button>`
         }
-        <span class="handoff-note">${escapeHtml(item.depositTerms)}</span>
+        ${!isSoon ? `<span class="handoff-note">${escapeHtml(item.depositTerms)}</span>` : ''}
       </div>
     </article>
   `;
@@ -183,7 +194,7 @@ function renderHome() {
             ${renderEditorialPhoto({
               src: 'assets/images/treatment-peel-mask.jpg',
               alt: 'Gloved practitioner applying a calming facial mask following corrective skin treatment',
-              caption: 'Browse by concern or compare all 40 appointments directly.',
+              caption: 'Browse by concern or compare all 38 bookable treatments directly.',
               variant: 'treatment'
             })}
           </div>
@@ -368,25 +379,6 @@ function renderHome() {
           </div>
 
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="prep-panel-3" id="prep-btn-3">
-              <span>Which skincare actives or medications need to be paused? (Draft)</span>
-              <span class="accordion-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="accordion-panel" id="prep-panel-3" role="region" aria-labelledby="prep-btn-3" hidden>
-              <div class="draft-banner">
-                <strong>Draft guidance — pending Rachel’s sign-off:</strong> Do not stop any prescribed medication without confirming with Rachel and your prescriber.
-              </div>
-              <ul class="prep-list">
-                <li><strong>Actives (e.g. Glycolic Acid, Retinol/Retinal):</strong> 1 week prior (Skin Prep guide also notes 1–2 weeks)</li>
-                <li><strong>Tretinoin &amp; topical prescriptions:</strong> 2 weeks prior</li>
-                <li><strong>Antibiotics:</strong> 2 weeks prior</li>
-                <li><strong>Topical steroids, sun exposure/tanning, waxing, IPL, laser or threading:</strong> 4 weeks prior</li>
-                <li><strong>Accutane / Roaccutane:</strong> 6 months prior</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="accordion-item">
             <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="prep-panel-4" id="prep-btn-4">
               <span>How do I contact the clinic with a question?</span>
               <span class="accordion-icon" aria-hidden="true">+</span>
@@ -461,7 +453,7 @@ function renderDirectory(activeSlug = 'all') {
         </nav>
         <h1 class="section-title">Treatment directory</h1>
         <p class="hero-lead" style="margin-top: 0.75rem; margin-bottom: 0;">
-          All 40 verified services grouped by treatment family so you can compare sessions, durations and fees side by side, and book directly on this site.
+          All 38 bookable treatments grouped by treatment family so you can compare sessions, durations and fees side by side, and book directly on this site.
         </p>
 
         <div class="filter-bar" role="navigation" aria-label="Filter treatments by category">
@@ -778,9 +770,15 @@ function renderBookingForm() {
   `;
 
   const serviceSelect = document.getElementById('booking-service-select');
+  serviceSelect.value = item.id;
   serviceSelect.addEventListener('change', (e) => {
-    activeBookingItem = getAppointmentById(e.target.value);
-    renderBookingForm();
+    const nextItem = getAppointmentById(e.target.value);
+    if (nextItem && !nextItem.comingSoon) {
+      activeBookingItem = nextItem;
+      renderBookingForm();
+      const refreshedSelect = document.getElementById('booking-service-select');
+      if (refreshedSelect) refreshedSelect.focus();
+    }
   });
 
   bookingModal.querySelectorAll('[data-slot]').forEach((btn) => {
